@@ -3,13 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Prabhav | Your Role | Your Field</title>
-  <meta name="description" content="Prabhav is a [your role] working on [your main topics].">
-  <meta name="author" content="Prabhav">
+  <title>Prabhav Thapa | Process Engineer</title>
+  <meta name="description" content="Prabhav Thapa is a chemical and process engineer in Calgary with experience in process simulation, PFD/P&amp;ID development, heat and material balances, HAZOP, TEA and CO2 capture.">
+  <meta name="author" content="Prabhav Thapa">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Prabhav | Your Role">
-  <meta property="og:description" content="[One-line summary of what you do.]">
+  <meta property="og:title" content="Prabhav Thapa | Process Engineer">
+  <meta property="og:description" content="Process simulation, design and optimization. Aspen Plus, HYSYS, PRO/II, AutoCAD Plant 3D. CO2 capture and clean energy.">
+  <meta property="og:image" content="assets/img/prabhav.jpg">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -17,19 +21,17 @@
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="site-name" href="#home">Prabhav</a>
+      <a class="brand" href="#home"><span class="brand-mark">PT</span> Prabhav Thapa</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" class="site-nav" aria-label="Main">
         <ul>
-          <li><a href="#home">Home</a></li>
-          <li><a href="#research">Research</a></li>
-          <li><a href="#publications">Publications</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#expertise">Expertise</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#experience">Experience</a></li>
+          <li><a href="#tools">Skills</a></li>
           <li><a href="#education">Education</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#references">References</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -37,294 +39,369 @@
 
   <main id="main">
 
-    <!-- ===== Home ===== -->
+    <!-- ===== Hero ===== -->
     <section id="home" class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <!-- Process-flow line art: feed → vessel → column → exchanger → product -->
+        <svg viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice">
+          <g fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M40 300 H220"/>
+            <rect x="220" y="230" width="90" height="140" rx="45"/>
+            <path d="M310 300 H430 V180 H470"/>
+            <rect x="470" y="80" width="70" height="300" rx="35"/>
+            <path d="M480 140 H530 M480 200 H530 M480 260 H530 M480 320 H530"/>
+            <path d="M505 80 V40 H700 V120"/>
+            <circle cx="700" cy="150" r="30"/>
+            <path d="M680 135 L720 165 M680 165 L720 135"/>
+            <path d="M700 180 V260 H800"/>
+            <rect x="800" y="220" width="160" height="80" rx="40"/>
+            <path d="M960 260 H1160"/>
+            <path d="M505 380 V440 H900"/>
+            <path d="M1140 252 L1160 260 L1140 268"/>
+            <path d="M880 432 L900 440 L880 448"/>
+          </g>
+        </svg>
+      </div>
       <div class="wrap hero-grid">
         <div class="hero-text">
-          <h1>Prabhav</h1>
-          <p class="role">Your Role | Your Second Role</p>
-          <p class="focus">Topic One • Topic Two • Topic Three</p>
-
-          <p>Write two or three sentences about who you are: your degree, where you studied or work, and the main problem you work on. Keep it plain and specific.</p>
-          <p>Add a second paragraph about the kind of work you have done, any industry experience, and what you are looking for next, such as a job, an internship or a PhD position.</p>
-
-          <ul class="link-row">
-            <li><a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GitHub</a></li>
-            <li><a href="https://www.linkedin.com/in/YOUR-PROFILE/" target="_blank" rel="noopener">LinkedIn</a></li>
-            <li><a href="assets/CV.pdf" download>Download CV (PDF)</a></li>
-          </ul>
+          <p class="eyebrow"><span class="dot"></span> Open to process engineering roles · Calgary, AB</p>
+          <h1>Prabhav Thapa</h1>
+          <p class="role">Process Engineer · Chemical Engineer</p>
+          <p class="lead">I turn process ideas into working designs: flowsheets, heat and material balances, PFDs and P&amp;IDs, equipment specifications and HAZOP-ready documentation, backed by hands-on plant and lab experience in CO<sub>2</sub> capture and clean energy.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#projects">View projects</a>
+            <a class="btn btn-ghost" href="assets/Prabhav_Thapa_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
+          </div>
         </div>
         <figure class="portrait">
-          <!-- Replace assets/img/profile.svg with your own photo, e.g. assets/img/profile.jpg -->
-          <img src="assets/img/profile.svg" width="640" height="800" alt="Portrait of Prabhav">
+          <img src="assets/img/prabhav.jpg" width="600" height="600" alt="Portrait of Prabhav Thapa">
         </figure>
       </div>
-    </section>
 
-    <!-- ===== Research ===== -->
-    <section id="research" class="section">
       <div class="wrap">
-        <h2>Research Interests</h2>
-        <dl class="interest-list">
-          <div>
-            <dt>Interest Area One</dt>
-            <dd>Describe this area in two or three sentences: the methods you use, the materials or systems you study, and the main application.</dd>
-          </div>
-          <div>
-            <dt>Interest Area Two</dt>
-            <dd>Describe the tools and techniques you use here, such as simulation software, lab methods or programming languages.</dd>
-          </div>
-          <div>
-            <dt>Interest Area Three</dt>
-            <dd>Describe a third topic, for example how you apply data science or machine learning in your field.</dd>
-          </div>
-          <div>
-            <dt>Interest Area Four</dt>
-            <dd>Describe any collaborative or side research topics. Delete this block if you only need three.</dd>
-          </div>
-        </dl>
+        <ul class="stats">
+          <li><span class="stat-num">250 t/d</span><span class="stat-label">SNG facility designed (PFDs, H&amp;MB, TEA)</span></li>
+          <li><span class="stat-num">3,000 t/d</span><span class="stat-label">Cement plant monitored via SCADA</span></li>
+          <li><span class="stat-num">12%</span><span class="stat-label">Energy-efficiency gain through heat integration</span></li>
+          <li><span class="stat-num">37%</span><span class="stat-label">Better CO<sub>2</sub> capacity retention in new materials</span></li>
+        </ul>
       </div>
     </section>
 
-    <!-- ===== Publications ===== -->
-    <section id="publications" class="section">
+    <!-- ===== About ===== -->
+    <section id="about" class="section">
+      <div class="wrap about-grid">
+        <div>
+          <p class="kicker">01 / About</p>
+          <h2>Process design, simulation and troubleshooting</h2>
+        </div>
+        <div class="about-text">
+          <p>I am a chemical engineer completing an M.Sc. in Chemical &amp; Petroleum Engineering at the University of Calgary, working with industry partner Cenovus Energy on CO<sub>2</sub> capture.</p>
+          <p>I have worked on process simulation, design and troubleshooting in plant and project settings. That includes developing PFDs and P&amp;IDs, running heat and material balances, preparing equipment specifications, supporting HAZOP studies and vendor drawing reviews, and carrying out techno-economic and environmental assessments.</p>
+          <p>I work in Aspen Plus, Aspen HYSYS, PRO/II and AutoCAD Plant 3D, and I use Python and MATLAB for data analysis and modelling. I'm looking for process engineering roles in energy, oil and gas, and chemical processing.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Expertise ===== -->
+    <section id="expertise" class="section section-alt">
       <div class="wrap">
-        <h2>Publications</h2>
-        <p class="note">Select a figure to enlarge it. The full list is also on <a href="https://scholar.google.com/" target="_blank" rel="noopener">Google Scholar</a>. My name is shown in bold.</p>
-
-        <h3>Journal articles</h3>
-
-        <h4 class="year">2026</h4>
-        <ul class="pub-list">
-          <li class="media-item">
-            <a class="media-img" href="assets/img/papers/paper-1.svg" title="Select to enlarge">
-              <img src="assets/img/papers/paper-1.svg" alt="Graphical abstract of paper one" loading="lazy">
-            </a>
-            <div class="media-text">
-              <p class="pub-title"><a href="https://doi.org/" target="_blank" rel="noopener">Title of your first paper goes here</a></p>
-              <p class="pub-authors"><strong>Prabhav</strong>, Co-author One, Co-author Two, Supervisor Name</p>
-              <p class="pub-venue"><em>Journal Name</em>, vol. 00, 000000, 2026. <span class="status">Published</span> · First author · DOI: <a href="https://doi.org/" target="_blank" rel="noopener">10.xxxx/xxxxx</a></p>
+        <p class="kicker">02 / Expertise</p>
+        <h2>Core competencies</h2>
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
             </div>
-          </li>
-          <li class="media-item">
-            <a class="media-img" href="assets/img/papers/paper-2.svg" title="Select to enlarge">
-              <img src="assets/img/papers/paper-2.svg" alt="Graphical abstract of paper two" loading="lazy">
-            </a>
-            <div class="media-text">
-              <p class="pub-title"><a href="https://doi.org/" target="_blank" rel="noopener">Title of your second paper goes here</a></p>
-              <p class="pub-authors">A Author, <strong>Prabhav</strong>, B Author, et al.</p>
-              <p class="pub-venue"><em>Journal Name</em>, 2026. <span class="status pending">Under review</span></p>
+            <h3>Process Design</h3>
+            <p>Flowsheeting, heat and material balances, heat integration, equipment sizing and scale-up studies.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 4v16"/></svg>
             </div>
-          </li>
-        </ul>
-
-        <h4 class="year">2025</h4>
-        <ul class="pub-list">
-          <li class="media-item">
-            <a class="media-img" href="assets/img/papers/paper-3.svg" title="Select to enlarge">
-              <img src="assets/img/papers/paper-3.svg" alt="Graphical abstract of paper three" loading="lazy">
-            </a>
-            <div class="media-text">
-              <p class="pub-title"><a href="https://doi.org/" target="_blank" rel="noopener">Title of an earlier paper goes here</a></p>
-              <p class="pub-authors">C Author, D Author, <strong>Prabhav</strong>, et al.</p>
-              <p class="pub-venue"><em>Journal Name</em>, 2025. <span class="status">Published</span> · DOI: <a href="https://doi.org/" target="_blank" rel="noopener">10.xxxx/xxxxx</a></p>
+            <h3>Drawings &amp; Documentation</h3>
+            <p>PFD and P&amp;ID development, equipment datasheets and specifications, utility summaries and technical reports.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
             </div>
-          </li>
-        </ul>
-
-        <h3>Conference presentations</h3>
-        <p class="note">Poster and oral presentations.</p>
-
-        <h4 class="year">2025</h4>
-        <ol class="pub-list plain">
-          <li>
-            <p class="pub-title">Title of your conference presentation</p>
-            <p class="pub-authors"><strong>Prabhav</strong>, Co-author One and Supervisor Name</p>
-            <p class="pub-venue">Conference name, dates, city, country. (Poster Presentation)</p>
-          </li>
-        </ol>
+            <h3>Process Simulation</h3>
+            <p>Steady-state models in Aspen Plus, Aspen HYSYS and PRO/II, plus thermodynamic and mass-transfer modelling.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3>Engineering Assessments</h3>
+            <p>HAZOP participation, techno-economic assessment (TEA) and environmental impact assessment (EIA).</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+            </div>
+            <h3>Plant Operations</h3>
+            <p>SCADA-based monitoring, spotting process deviations, field troubleshooting and plant performance reporting.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 3v6L4 19a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2L15 9V3"/><path d="M8 3h8M7 15h10"/></svg>
+            </div>
+            <h3>CO<sub>2</sub> Capture &amp; Lab Testing</h3>
+            <p>Material synthesis, fixed-bed column and TGA testing, and BET, FTIR, XRD, XPS and CHNS characterization.</p>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- ===== Projects ===== -->
     <section id="projects" class="section">
       <div class="wrap">
-        <h2>Research Projects</h2>
+        <p class="kicker">03 / Projects</p>
+        <h2>Selected projects</h2>
 
-        <article class="project media-item featured">
-          <a class="media-img" href="assets/img/papers/paper-1.svg" title="Select to enlarge">
-            <img src="assets/img/papers/paper-1.svg" alt="Figure from the main project" loading="lazy">
-          </a>
-          <div class="media-text">
-            <h3>Name of your main project</h3>
-            <p class="project-meta">Institution, 2024–2026 · Your role · Supervisor: Name · <a href="https://doi.org/" target="_blank" rel="noopener">Related paper</a></p>
-            <p>Explain what you built or studied, which tools you used, and what the result was, in three or four sentences.</p>
-            <ul>
-              <li>Key task or contribution one.</li>
-              <li>Key task or contribution two.</li>
-              <li>Key method, model or software used.</li>
-              <li>Main result or outcome.</li>
+        <div class="project-list">
+          <article class="project">
+            <div class="project-head">
+              <span class="tag">Process Design</span>
+              <span class="project-year">2021 – 2022</span>
+            </div>
+            <h3>250 t/d synthetic natural gas (SNG) facility</h3>
+            <p>Prepared PFDs, heat and material balances and utility summaries. Carried out the TEA and EIA, covering utilities, capital and operating costs and economic sensitivities. Took part in HAZOP studies and vendor drawing reviews with cross-functional teams.</p>
+            <ul class="metrics">
+              <li><strong>250 t/d</strong> plant capacity</li>
+              <li><strong>HAZOP</strong> and vendor reviews</li>
             </ul>
-          </div>
-        </article>
+            <p class="stack">Aspen Plus · PFD / H&amp;MB · TEA · EIA</p>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <span class="tag">Simulation</span>
+              <span class="project-year">Published 2025</span>
+            </div>
+            <h3>Bioethanol and SNG co-production from molasses</h3>
+            <p>Designed an integrated bioethanol and natural gas co-production process in Aspen Plus, and used heat integration and process optimization to raise efficiency. Published in <em>Biomass and Bioenergy</em>.</p>
+            <ul class="metrics">
+              <li><strong>+12%</strong> energy efficiency</li>
+              <li><strong>72%</strong> carbon efficiency</li>
+            </ul>
+            <p class="stack">Aspen Plus · Heat integration · <a href="https://doi.org/10.1016/j.biombioe.2025.108057" target="_blank" rel="noopener">Paper</a></p>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <span class="tag">CO<sub>2</sub> Capture</span>
+              <span class="project-year">2024 – Present</span>
+            </div>
+            <h3>Oxidatively stable amine materials for CO<sub>2</sub> capture</h3>
+            <p>With industry partner Cenovus Energy, developed amine-based sorbents and tested them in TGA and fixed-bed columns across temperatures and concentrations. Applied kinetic and mass-transfer models to judge performance and scale-up potential.</p>
+            <ul class="metrics">
+              <li><strong>+37%</strong> CO<sub>2</sub> capacity retention</li>
+              <li><strong>Scale-up</strong> modelling</li>
+            </ul>
+            <p class="stack">Fixed-bed · TGA · BET / XRD / XPS · <a href="https://doi.org/10.1039/d6ra09820g" target="_blank" rel="noopener">Paper (RSC Advances)</a></p>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <span class="tag">Operations</span>
+              <span class="project-year">2021</span>
+            </div>
+            <h3>Cement plant process monitoring</h3>
+            <p>Monitored vertical roller mills and coal mills through SCADA at a 3,000 t/d cement plant. Flagged process deviations and equipment problems to field engineers to cut downtime, and wrote up trends for monthly performance reports.</p>
+            <ul class="metrics">
+              <li><strong>3,000 t/d</strong> plant</li>
+              <li><strong>SCADA</strong> monitoring</li>
+            </ul>
+            <p class="stack">SCADA · Troubleshooting · As-built docs</p>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <span class="tag">Lab-scale Design</span>
+              <span class="project-year">2021 – 2022</span>
+            </div>
+            <h3>Lab-scale SNG production system</h3>
+            <p>Helped develop the equipment specifications and process model for a 100 g/h synthetic natural gas unit at the Green Hydrogen Lab.</p>
+            <ul class="metrics">
+              <li><strong>100 g/h</strong> production rate</li>
+              <li><strong>Equipment</strong> specs</li>
+            </ul>
+            <p class="stack">Process modelling · Equipment sizing</p>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <span class="tag">Emissions</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Methane emissions intelligence platform</h3>
+            <p>Shaped a concept that links methane sensor data with SCADA to find fugitive emissions and operational losses. Ran customer discovery with upstream oil and gas operators in Alberta.</p>
+            <ul class="metrics">
+              <li><strong>CAD $28–100M/yr</strong> losses addressed</li>
+            </ul>
+            <p class="stack">SCADA · Methane monitoring · Avatar Innovations</p>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- ===== Experience ===== -->
-    <section id="experience" class="section">
+    <section id="experience" class="section section-alt">
       <div class="wrap">
-        <h2>Professional Experience</h2>
+        <p class="kicker">04 / Experience</p>
+        <h2>Professional experience</h2>
 
-        <div class="entry">
-          <p class="entry-date">2024 – Present</p>
-          <div class="entry-body">
-            <h3>Job Title</h3>
-            <p class="entry-org">Organization, City, Country</p>
-            <p>Describe what you did in this role and what you achieved, in two or three sentences.</p>
+        <ol class="timeline">
+          <li>
+            <p class="tl-date">Sep 2024 – Present</p>
+            <h3>Graduate Research Assistant</h3>
+            <p class="tl-org">University of Calgary, Canada · Industry partner: Cenovus Energy</p>
+            <ul>
+              <li>Synthesized amine-based materials for CO<sub>2</sub> capture, improving CO<sub>2</sub> capacity retention by 37% under oxidative conditions.</li>
+              <li>Characterized structure and surface chemistry with BET, XRD, XPS and CHNS, and documented results in technical reports.</li>
+              <li>Ran TGA and fixed-bed column adsorption tests, kept test logs, and applied kinetic and mass-transfer models to assess scale-up potential.</li>
+            </ul>
+          </li>
+          <li>
+            <p class="tl-date">2025 – 2026</p>
+            <h3>Teaching Assistant</h3>
+            <p class="tl-org">University of Calgary · Numerical Methods for Engineers; CCUS: Principles, Technology &amp; Analysis</p>
+            <ul>
+              <li>Supported 100+ undergraduates in numerical methods and Python programming.</li>
+              <li>Supported 70+ graduate students and industry professionals in CCUS, including DAC, amine absorption, adsorption and Aspen-based simulation.</li>
+            </ul>
+          </li>
+          <li>
+            <p class="tl-date">Oct 2021 – Jul 2022</p>
+            <h3>Research Assistant</h3>
+            <p class="tl-org">Green Hydrogen Lab, Kathmandu University, Nepal</p>
+            <ul>
+              <li>Designed a bioethanol and natural gas co-production process in Aspen Plus with 12% better energy efficiency and 72% carbon efficiency.</li>
+              <li>Prepared PFDs, heat and material balances and utility summaries for a 250 t/d SNG facility, and took part in HAZOP studies and vendor drawing reviews.</li>
+              <li>Conducted the TEA and EIA for the same facility, and mentored junior students in equipment sizing and simulation troubleshooting.</li>
+            </ul>
+          </li>
+          <li>
+            <p class="tl-date">Jan 2021 – Jul 2021</p>
+            <h3>Process Intern</h3>
+            <p class="tl-org">Shivam Cements Limited, Nepal</p>
+            <ul>
+              <li>Monitored vertical roller mills and coal mills through SCADA at a 3,000 t/d cement plant.</li>
+              <li>Reported process deviations and equipment issues to field engineers, working with maintenance and operations to reduce downtime.</li>
+              <li>Documented equipment performance and production trends for monthly reports, and helped with as-built documentation.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="tools" class="section">
+      <div class="wrap">
+        <p class="kicker">05 / Skills</p>
+        <h2>Software and technical skills</h2>
+        <div class="tool-groups">
+          <div class="tool-group">
+            <h3>Process Simulation</h3>
+            <ul class="chips"><li>Aspen Plus</li><li>Aspen HYSYS</li><li>PRO/II</li></ul>
           </div>
-        </div>
-
-        <div class="entry">
-          <p class="entry-date">2022 – 2024</p>
-          <div class="entry-body">
-            <h3>Earlier Job Title</h3>
-            <p class="entry-org">Organization, City, Country</p>
-            <p>Describe your responsibilities, the tools you used and anything you are proud of.</p>
+          <div class="tool-group">
+            <h3>Design &amp; Drawings</h3>
+            <ul class="chips"><li>AutoCAD Plant 3D</li><li>PFD / P&amp;ID</li><li>Equipment datasheets</li></ul>
+          </div>
+          <div class="tool-group">
+            <h3>Process Engineering</h3>
+            <ul class="chips"><li>Heat &amp; material balances</li><li>Heat integration</li><li>Equipment sizing</li><li>Scale-up</li><li>Optimization</li></ul>
+          </div>
+          <div class="tool-group">
+            <h3>Assessments</h3>
+            <ul class="chips"><li>HAZOP</li><li>TEA</li><li>EIA</li></ul>
+          </div>
+          <div class="tool-group">
+            <h3>Programming &amp; Data</h3>
+            <ul class="chips"><li>Python</li><li>MATLAB</li><li>Excel</li><li>Data analysis</li><li>Thermodynamic modelling</li></ul>
+          </div>
+          <div class="tool-group">
+            <h3>Operations &amp; Lab</h3>
+            <ul class="chips"><li>SCADA</li><li>Fixed-bed column</li><li>TGA</li><li>BET · FTIR · XRD · XPS · CHNS</li></ul>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ===== Education ===== -->
-    <section id="education" class="section">
+    <section id="education" class="section section-alt">
       <div class="wrap">
-        <h2>Education</h2>
-
-        <div class="entry">
-          <p class="entry-date">2024 – 2026</p>
-          <div class="entry-body">
-            <h3>Master's Degree in Your Subject</h3>
-            <p class="entry-org">University Name, City, Country</p>
-            <p>Advisor: Name. Research area: short description.</p>
-          </div>
-        </div>
-
-        <div class="entry">
-          <p class="entry-date">2018 – 2022</p>
-          <div class="entry-body">
-            <h3>Bachelor's Degree in Your Subject</h3>
-            <p class="entry-org">University Name, City, Country</p>
-            <p>Final-year project: “Title of your project”.</p>
-          </div>
-        </div>
-
-        <h3 class="sub">Training, leadership and service</h3>
-        <ul class="plain-list">
-          <li>Training course or certificate (Month Year).</li>
-          <li>Leadership or volunteer role, Organization (Month Year).</li>
-          <li>Editor, organizer or club role (Month Year).</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ===== Skills ===== -->
-    <section id="skills" class="section">
-      <div class="wrap">
-        <h2>Technical Skills</h2>
-        <dl class="skill-list">
-          <div>
-            <dt>Software</dt>
-            <dd>Tool one, Tool two, Tool three</dd>
-          </div>
-          <div>
-            <dt>Programming and Data Science</dt>
-            <dd>Python, MATLAB, Machine Learning, Data Analysis</dd>
-          </div>
-          <div>
-            <dt>Domain Skills</dt>
-            <dd>Skill one, Skill two, Skill three</dd>
-          </div>
-          <div>
-            <dt>Lab or Field Methods</dt>
-            <dd>Method one, Method two</dd>
-          </div>
-          <div>
-            <dt>Office Packages</dt>
-            <dd>MS Word, MS Excel, MS PowerPoint</dd>
-          </div>
-        </dl>
-      </div>
-    </section>
-
-    <!-- ===== References ===== -->
-    <section id="references" class="section">
-      <div class="wrap">
-        <h2>References</h2>
-        <div class="ref-grid">
-          <div class="ref">
-            <h3>Prof. Reference One</h3>
-            <p>Title<br>
-            Department<br>
-            University, Country<br>
-            Email: <a href="mailto:name@example.com">name@example.com</a></p>
-          </div>
-          <div class="ref">
-            <h3>Prof. Reference Two</h3>
-            <p>Title<br>
-            Department<br>
-            University, Country<br>
-            Email: <a href="mailto:name@example.com">name@example.com</a></p>
-          </div>
-          <div class="ref">
-            <h3>Reference Three</h3>
-            <p>Title<br>
-            Organization, Country<br>
-            Email: <a href="mailto:name@example.com">name@example.com</a></p>
-          </div>
+        <p class="kicker">06 / Education</p>
+        <h2>Education, publications and awards</h2>
+        <div class="edu-grid">
+          <article class="edu">
+            <p class="tl-date">Sep 2023 – Dec 2026</p>
+            <h3>M.Sc. Chemical &amp; Petroleum Engineering</h3>
+            <p class="tl-org">University of Calgary, Canada</p>
+            <p>Thesis: Development of Oxidatively Stable Amine-based Materials for CO<sub>2</sub> Capture.</p>
+          </article>
+          <article class="edu">
+            <p class="tl-date">Aug 2016 – Nov 2020</p>
+            <h3>B.Eng. Chemical Science &amp; Engineering</h3>
+            <p class="tl-org">Kathmandu University, Nepal</p>
+            <p>Thesis: Oxygen Enrichment Using Vacuum Pressure Swing Adsorption (VPSA).</p>
+          </article>
+          <article class="edu">
+            <p class="tl-date">Publications</p>
+            <h3>Selected publications</h3>
+            <ul>
+              <li><a href="https://doi.org/10.1039/d6ra09820g" target="_blank" rel="noopener">Oxidative stability of pentaethylenehexamine-functionalized mesoporous silica sorbents modified with propylene oxide and 1,2-epoxybutane for CO<sub>2</sub> capture</a>. <em>RSC Advances</em>, 2026. First author.</li>
+              <li><a href="https://doi.org/10.1016/j.biombioe.2025.108057" target="_blank" rel="noopener">Molasses to energy: techno-economic and environmental assessment of co-production of bioethanol and synthetic natural gas</a>. <em>Biomass and Bioenergy</em>, 2025. First author.</li>
+              <li><a href="https://doi.org/10.1016/j.mtla.2022.101357" target="_blank" rel="noopener">Updates in phase change materials for thermoelectric devices: status and challenges</a>. <em>Materialia</em>, 2022.</li>
+              <li><a href="https://doi.org/10.1007/978-3-030-94375-2_8" target="_blank" rel="noopener">Defect in carbon nanostructures through electrospinning: status and prospect</a>. Book chapter, Springer.</li>
+              <li><a href="https://doi.org/10.1007/978-3-030-79979-3_12" target="_blank" rel="noopener">Surface-functionalized electrospun nanofibers for tissue engineering</a>. Book chapter, Springer.</li>
+            </ul>
+          </article>
+          <article class="edu">
+            <p class="tl-date">Awards &amp; Leadership</p>
+            <h3>Recognition</h3>
+            <ul>
+              <li>Graduate Excellence Award, Dept. of Chemical and Petroleum Engineering, University of Calgary (2025)</li>
+              <li>Nominee, Michael Lazar Community Service Award, University of Calgary (2025)</li>
+              <li>International Graduate Tuition Award, University of Calgary (2024–2025)</li>
+              <li>VP Student Life, Schulich School of Engineering GSA, serving 1,000+ graduate students (2025–2026)</li>
+              <li>VP Student Life, CPEGA: led a research symposium for 100+ attendees and cut club expenses by 20% (2025)</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- ===== Contact ===== -->
-    <section id="contact" class="section">
-      <div class="wrap">
-        <h2>Contact</h2>
-        <dl class="contact-list">
-          <div>
-            <dt>Email</dt>
-            <dd><a href="mailto:you@example.com">you@example.com</a></dd>
-          </div>
-          <div>
-            <dt>Location</dt>
-            <dd>City, Country</dd>
-          </div>
-          <div>
-            <dt>Profiles</dt>
-            <dd>
-              <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GitHub</a><br>
-              <a href="https://www.linkedin.com/in/YOUR-PROFILE/" target="_blank" rel="noopener">LinkedIn</a>
-            </dd>
-          </div>
-          <div>
-            <dt>CV</dt>
-            <dd><a href="assets/CV.pdf" download>Download CV (PDF)</a></dd>
-          </div>
-        </dl>
+    <section id="contact" class="section contact">
+      <div class="wrap contact-inner">
+        <div>
+          <p class="kicker">07 / Contact</p>
+          <h2>Let's talk process engineering</h2>
+          <p>I'm open to process engineering, design and operations roles in energy, oil and gas, and chemicals. Email is the fastest way to reach me.</p>
+          <a class="btn btn-primary" href="mailto:prabhavthapa10@gmail.com">Email me</a>
+        </div>
+        <ul class="contact-list">
+          <li><span>Email</span><a href="mailto:prabhavthapa10@gmail.com">prabhavthapa10@gmail.com</a></li>
+          <li><span>Location</span>Calgary, Alberta, Canada</li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/prabhavthapa" target="_blank" rel="noopener">linkedin.com/in/prabhavthapa</a></li>
+          <li><span>Resume</span><a href="assets/Prabhav_Thapa_Resume.pdf" target="_blank" rel="noopener">Download PDF</a></li>
+        </ul>
       </div>
     </section>
 
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
-      <p>© <span id="year">2026</span> Prabhav. <a href="#home">Back to top</a></p>
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Prabhav Thapa · Process Engineer · Calgary, AB</p>
+      <a href="#home">Back to top ↑</a>
     </div>
   </footer>
-
-  <div class="lightbox" id="lightbox" hidden>
-    <button class="lightbox-close" type="button" aria-label="Close">×</button>
-    <img alt="">
-  </div>
 
   <script src="js/main.js"></script>
 </body>
